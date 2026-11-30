@@ -93,6 +93,16 @@ export const experience = [
 // ─────────────────────────────────────────────────────────────
 export const projects = [
   {
+    title: 'Aswang',
+    // wording taken from the game's own README
+    description:
+      'A top-down 3D survival horror game set in a remote Visayan barrio in the 1950s. Survive each night until sunrise while creatures from Philippine folklore hunt you, each beaten by the counter the old stories give.',
+    tech: ['React', 'TypeScript', 'three.js', 'React Three Fiber', 'Blender'],
+    image: 'works/aswang.webp',
+    link: 'https://santopapa20.github.io/Aswang/',
+    repo: 'https://github.com/santopapa20/Aswang',
+  },
+  {
     title: 'Sakay Sugbo',
     // wording taken from the project's own README
     description:
