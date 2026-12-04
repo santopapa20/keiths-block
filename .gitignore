@@ -10,3 +10,6 @@ models-unused
 .DS_Store
 Thumbs.db
 *.log
+
+# résumé source and exports (kept local)
+/resume/
